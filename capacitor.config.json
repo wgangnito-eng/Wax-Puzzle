@@ -1,0 +1,9 @@
+{
+  "appId": "app.waxpuzzle.jeu",
+  "appName": "Wax Puzzle",
+  "webDir": "www",
+  "backgroundColor": "#140a20",
+  "android": {
+    "allowMixedContent": false
+  }
+}
